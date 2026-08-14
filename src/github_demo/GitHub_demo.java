@@ -16,6 +16,7 @@ public class GitHub_demo {
     public static void main(String[] args) {
         // TODO code application logic here
         System.out.println("My first statement");
+        System.out.println("My second statement");
     }
     
 }
